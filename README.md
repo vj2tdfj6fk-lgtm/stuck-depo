@@ -1,0 +1,2 @@
+# stuck-depo
+c proje
